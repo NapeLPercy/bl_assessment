@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+
+  --color-brand-purple: #A855F8;
+  --color-brand-text: #323232;
+  --color-brand-background: #F8F8F8;
+
+  --color-background: #F8F8F8;
+  --color-foreground: #323232;
+
+  --color-border: #E5E5E5;
+  --color-input: #E5E5E5;
+  --color-ring: #A855F8;
+
+  --color-primary: #A855F8;
+  --color-primary-foreground: #FFFFFF;
+
+  --color-secondary: #F3E8FF;
+  --color-secondary-foreground: #323232;
+
+  --color-muted: #F1F1F1;
+  --color-muted-foreground: #6B6B6B;
+
+  --color-accent: #A855F8;
+  --color-accent-foreground: #FFFFFF;
+
+  --color-destructive: #EF4444;
+  --color-destructive-foreground: #FFFFFF;
+
+  --radius-xl: 12px;
+}
+
+:root {
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Poppins", sans-serif;
+  }
+}
