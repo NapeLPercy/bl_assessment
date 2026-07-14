@@ -119,7 +119,7 @@ Add:
 
 ```env
 VITE_API_URL=http://localhost:8000
-VITE_AUTH_API_KEY=any string (This should be the same value as VITE_AUTH_API_KEY of the backend's .env)
+VITE_AUTH_API_KEY=any string (This should be the same value as AUTH_API_KEY of the backend's .env)
 ```
 
 Run the frontend:
